@@ -1,0 +1,80 @@
+{
+  "categories": [
+    { "id": "v60", "ar": "قهوة V60", "en": "V60 Coffee" },
+    { "id": "hot-coffee", "ar": "القهوة الساخنة", "en": "Hot Coffee" },
+    { "id": "jabana", "ar": "الجبنة السودانية", "en": "Sudanese Jabana" },
+    { "id": "tea", "ar": "الشاي والأعشاب", "en": "Tea & Herbs" },
+    { "id": "warm", "ar": "مشروبات دافئة", "en": "Warm Drinks" },
+    { "id": "cold", "ar": "المشروبات الباردة", "en": "Cold Drinks" },
+    { "id": "frappuccino", "ar": "فرابتشينو", "en": "Frappuccino" },
+    { "id": "juices", "ar": "العصائر", "en": "Fresh Juices" },
+    { "id": "mojito", "ar": "الموهيتو", "en": "Mojito" }
+  ],
+  "items": [
+    { "id": "v60-hot", "category": "v60", "ar": "ساخن", "en": "Hot V60", "price": 14, "kcal": 5, "descAr": "قهوة مقطرة يدوياً بقوام خفيف ونكهة صافية.", "descEn": "Hand-poured drip with a light body and clean flavor." },
+    { "id": "v60-iced", "category": "v60", "ar": "بارد", "en": "Iced V60", "price": 14, "kcal": 5, "descAr": "قهوة مقطرة على الثلج تبرز النكهات الفاكهية والمنعشة.", "descEn": "Flash-chilled pour-over coffee highlighting bright, refreshing notes." },
+
+    { "id": "espresso", "category": "hot-coffee", "ar": "إسبريسو", "en": "Espresso", "price": 8, "kcal": 5, "descAr": "جرعة إسبريسو مركزة بكريما ذهبية غنية.", "descEn": "Rich, concentrated espresso shot topped with golden crema." },
+    { "id": "americano", "category": "hot-coffee", "ar": "أمريكانو", "en": "Americano", "price": 8, "kcal": 5, "descAr": "إسبريسو ممزوج بالماء الساخن لمذاق سلس ومتوازن.", "descEn": "Smooth espresso diluted with hot water for a clean finish." },
+    { "id": "cappuccino", "category": "hot-coffee", "ar": "كابتشينو", "en": "Cappuccino", "price": 12, "kcal": 95, "descAr": "إسبريسو مع حليب مبخر ورغوة كثيفة ومخملية.", "descEn": "Classic espresso with steamed milk and thick velvety microfoam." },
+    { "id": "cortado", "category": "hot-coffee", "ar": "كورتادو", "en": "Cortado", "price": 11, "kcal": 65, "descAr": "توازن مثالي بين الإسبريسو وكمية متساوية من الحليب الدافئ.", "descEn": "Equal parts rich espresso and silky warm milk." },
+    { "id": "latte", "category": "hot-coffee", "ar": "لاتيه", "en": "Latte", "price": 13, "kcal": 180, "descAr": "إسبريسو ناعم مع حليب مبخر وطبقة رغوة خفيفة.", "descEn": "Creamy steamed milk poured over smooth specialty espresso." },
+    { "id": "flat-white", "category": "hot-coffee", "ar": "فلات وايت", "en": "Flat White", "price": 12, "kcal": 130, "descAr": "إسبريسو مزدوج مع حليب مخملي بقوام غني.", "descEn": "Double ristretto-style espresso with silky microfoam." },
+    { "id": "mocha", "category": "hot-coffee", "ar": "موكا", "en": "Mocha", "price": 13, "kcal": 260, "descAr": "مزيج فاخر من الإسبريسو والشوكولاتة الداكنة والحليب.", "descEn": "Espresso blended with rich dark chocolate and steamed milk." },
+    { "id": "spanish-latte", "category": "hot-coffee", "ar": "سبانيش لاتيه", "en": "Spanish Latte", "price": 13, "kcal": 220, "featured": true, "descAr": "الأكثر طلباً؛ إسبريسو مع حليب مبخر ولمسة حليب مكثف محلى.", "descEn": "House favorite; espresso with steamed milk and sweet condensed milk." },
+    { "id": "coffee-of-the-day", "category": "hot-coffee", "ar": "قهوة اليوم", "en": "Coffee of the Day", "price": 10, "kcal": 5, "descAr": "محصول يومي مختار بعناية ومحضر طازجاً.", "descEn": "Freshly brewed daily selection of specialty filter coffee." },
+    { "id": "turkish-coffee", "category": "hot-coffee", "ar": "قهوة تركية", "en": "Turkish Coffee", "price": 7, "kcal": 5, "descAr": "قهوة تركية أصيلة مطحونة ناعماً برغوة تقليدية.", "descEn": "Traditional finely ground Turkish coffee brewed to perfection." },
+
+    { "id": "sudanese-jabana", "category": "jabana", "ar": "جبنة سودانية", "en": "Sudanese Jabana", "price": 7, "kcal": 5, "descAr": "فنجان قهوة سودانية أصيلة محمصة بتوابل عطرية دافئة.", "descEn": "Authentic Sudanese spiced coffee served in a traditional cup." },
+    { "id": "sudanese-jabana-pot", "category": "jabana", "ar": "جبنة سودانية في جبنة", "en": "Sudanese Jabana (Full Pot)", "price": 20, "kcal": 5, "featured": true, "descAr": "تقديم متكامل في إناء الجبنة الفخاري التقليدي للمشاركة والأجواء الدافئة.", "descEn": "Signature full clay Jabana pot brewed with aromatic spices for sharing." },
+
+    { "id": "red-tea", "category": "tea", "ar": "شاي أحمر", "en": "Red Tea", "price": 5, "kcal": 2, "descAr": "شاي أحمر فاخر مخدر على الأصول.", "descEn": "Classic full-bodied black tea steeped to perfection." },
+    { "id": "green-tea", "category": "tea", "ar": "شاي أخضر", "en": "Green Tea", "price": 5, "kcal": 2, "descAr": "شاي أخضر نقي وخفيف بطعم منعش.", "descEn": "Light and refreshing pure green tea leaves." },
+    { "id": "green-tea-mint", "category": "tea", "ar": "شاي أخضر بالنعناع", "en": "Green Tea with Mint", "price": 5, "kcal": 2, "descAr": "شاي أخضر ممزوج بأوراق النعناع الطازج.", "descEn": "Soothing green tea infused with fresh mint leaves." },
+    { "id": "fresh-mint", "category": "tea", "ar": "نعناع", "en": "Fresh Mint", "price": 4, "kcal": 2, "descAr": "منقوع أوراق النعناع الطازج المهدئ.", "descEn": "Fragrant infusion of freshly picked mint leaves." },
+    { "id": "hot-karkadeh", "category": "tea", "ar": "كركدي", "en": "Hot Karkadeh", "price": 5, "kcal": 5, "descAr": "مشروب الكركديه الدافئ بنكهة طبيعية منعشة.", "descEn": "Warm ruby-red hibiscus infusion with tangy floral notes." },
+    { "id": "ginger-lemon", "category": "tea", "ar": "زنجبيل بالليمون", "en": "Ginger Lemon", "price": 6, "kcal": 10, "descAr": "زنجبيل طازج دافئ مع عصرة ليمون منعشة.", "descEn": "Warm fresh ginger brewed with zesty lemon." },
+    { "id": "ginger-orange", "category": "tea", "ar": "زنجبيل بالبرتقال", "en": "Ginger Orange", "price": 7, "kcal": 25, "descAr": "مزيج دافئ من الزنجبيل الطازج والبرتقال الطبيعي.", "descEn": "Aromatic fresh ginger paired with sweet citrus orange." },
+    { "id": "milk-tea", "category": "tea", "ar": "شاي حليب", "en": "Milk Tea", "price": 6, "kcal": 110, "descAr": "شاي أحمر غني ممزوج بالحليب الدافئ.", "descEn": "Smooth, comforting black tea blended with warm milk." },
+    { "id": "spiced-milk-tea", "category": "tea", "ar": "شاي حليب مقنن", "en": "Spiced Milk Tea", "price": 6, "kcal": 110, "descAr": "شاي حليب على الطريقة الخاصة ببهارات عطرية متوازنة.", "descEn": "Traditional spiced milk tea with warm aromatic cardamom notes." },
+    { "id": "red-tea-pot", "category": "tea", "ar": "براد شاي أحمر", "en": "Red Tea Pot", "price": 15, "kcal": 5, "descAr": "إبريق شاي أحمر مثالي للجلسات والمشاركة.", "descEn": "Generous pot of freshly brewed red tea for sharing." },
+    { "id": "milk-tea-pot", "category": "tea", "ar": "براد شاي حليب", "en": "Milk Tea Pot", "price": 20, "kcal": 300, "descAr": "إبريق شاي حليب ساخن وكريمي للجلسات.", "descEn": "Full pot of rich, creamy hot milk tea for the table." },
+
+    { "id": "hot-chocolate", "category": "warm", "ar": "هوت تشوكليت", "en": "Hot Chocolate", "price": 12, "kcal": 230, "descAr": "شوكولاتة ساخنة غنية وكريمية لمزاج دافئ.", "descEn": "Velvety, indulgent hot chocolate crafted for cozy moments." },
+    { "id": "sahlab", "category": "warm", "ar": "سحلب", "en": "Sahlab", "price": 12, "kcal": 280, "descAr": "سحلب تقليدي دافئ بقوام كريمي ورشة قرفة.", "descEn": "Creamy traditional winter sahlab dusted with warm cinnamon." },
+    { "id": "hot-cider", "category": "warm", "ar": "هوت سيدر", "en": "Hot Cider", "price": 7, "kcal": 95, "descAr": "عصير تفاح دافئ متبل بالقرفة والقرنفل.", "descEn": "Warm spiced apple cider with comforting cinnamon notes." },
+
+    { "id": "mazaj-fal-iced-tea", "category": "cold", "ar": "آيس تي مزاج فال", "en": "Mazaj Fal Iced Tea", "price": 8, "kcal": 10, "featured": true, "descAr": "خلطة مزاج فال الخاصة للشاي المثلج المنعش.", "descEn": "Our signature house-crafted chilled iced tea blend." },
+    { "id": "peach-iced-tea", "category": "cold", "ar": "آيس تي خوخ", "en": "Peach Iced Tea", "price": 8, "kcal": 15, "descAr": "شاي مثلج بنكهة الخوخ الناضج والمنعش.", "descEn": "Chilled tea infused with sweet, juicy peach flavor." },
+    { "id": "orange-iced-tea", "category": "cold", "ar": "آيس تي برتقال", "en": "Orange Iced Tea", "price": 9, "kcal": 20, "descAr": "شاي مثلج بلمسة حمضية منعشة من البرتقال.", "descEn": "Crisp iced tea balanced with bright citrus orange." },
+    { "id": "lemon-iced-tea", "category": "cold", "ar": "آيس تي ليمون", "en": "Lemon Iced Tea", "price": 7, "kcal": 10, "descAr": "شاي مثلج كلاسيكي مع الليمون المنعش.", "descEn": "Classic chilled iced tea with a refreshing lemon twist." },
+    { "id": "iced-americano", "category": "cold", "ar": "آيس أمريكانو", "en": "Iced Americano", "price": 8, "kcal": 5, "descAr": "إسبريسو بارد مع الماء والثلج لنكهة نقية.", "descEn": "Crisp espresso poured over cold water and crystal ice." },
+    { "id": "iced-latte", "category": "cold", "ar": "آيس لاتيه", "en": "Iced Latte", "price": 13, "kcal": 180, "descAr": "إسبريسو ممزوج بالحليب البارد والثلج.", "descEn": "Chilled espresso layered with cold milk over ice." },
+    { "id": "iced-spanish", "category": "cold", "ar": "آيس سبانيش", "en": "Iced Spanish Latte", "price": 14, "kcal": 220, "descAr": "إسبريسو مثلج مع الحليب البارد والحليب المكثف المحلى.", "descEn": "Iced espresso swirled with cold milk and sweet condensed milk." },
+    { "id": "iced-mocha", "category": "cold", "ar": "آيس موكا", "en": "Iced Mocha", "price": 15, "kcal": 260, "descAr": "قهوة مثلجة غنية بالشوكولاتة والحليب البارد.", "descEn": "Chilled espresso blended with rich chocolate and milk over ice." },
+    { "id": "iced-matcha", "category": "cold", "ar": "آيس ماتشا", "en": "Iced Matcha", "price": 15, "kcal": 190, "descAr": "ماتشا يابانية فاخرة مخفوقة مع الحليب البارد والثلج.", "descEn": "Ceremonial-grade matcha whisked with cold milk over ice." },
+    { "id": "freddo", "category": "cold", "ar": "الفريدو", "en": "Freddo", "price": 8, "kcal": 220, "descAr": "قهوة باردة مخفوقة بقوام رغوي منعش.", "descEn": "Chilled whipped coffee with a smooth, frothy texture." },
+    { "id": "soft-drinks", "category": "cold", "ar": "مشروبات غازية", "en": "Soft Drinks", "price": 3, "kcal": 140, "descAr": "تشكيلة مشروبات غازية باردة.", "descEn": "Assorted ice-cold carbonated soft drinks." },
+    { "id": "mineral-water", "category": "cold", "ar": "مياه معدنية", "en": "Mineral Water", "price": 1, "kcal": 0, "descAr": "مياه شرب معدنية نقية ومبردة.", "descEn": "Pure, chilled bottled mineral water." },
+    { "id": "diet-soft-drink", "category": "cold", "ar": "دايت", "en": "Diet Soft Drink", "price": 3, "kcal": 0, "descAr": "مشروب غازي دايت خالٍ من السعرات الحرارية.", "descEn": "Zero-calorie chilled diet soft drink." },
+
+    { "id": "chocolate-frappuccino", "category": "frappuccino", "ar": "شوكلاته", "en": "Chocolate Frappuccino", "price": 13, "kcal": 300, "descAr": "مشروب مثلج كريمي مخفوق بنكهة الشوكولاتة الغنية.", "descEn": "Ice-blended creamy chocolate frappuccino." },
+    { "id": "vanilla-frappuccino", "category": "frappuccino", "ar": "فانيليا", "en": "Vanilla Frappuccino", "price": 13, "kcal": 240, "descAr": "مشروب مثلج ناعم بنكهة الفانيليا الطبيعية.", "descEn": "Smooth ice-blended vanilla bean frappuccino." },
+    { "id": "oreo-frappuccino", "category": "frappuccino", "ar": "أوريو", "en": "Oreo Frappuccino", "price": 13, "kcal": 350, "descAr": "مزيج مثلج وكريمي مع قطع بسكويت الأوريو المقرمش.", "descEn": "Creamy ice-blended treat loaded with crushed Oreo cookies." },
+
+    { "id": "fresh-orange", "category": "juices", "ar": "برتقال", "en": "Fresh Orange", "price": 12, "kcal": 150, "descAr": "عصير برتقال طبيعي طازج 100%.", "descEn": "100% freshly squeezed natural orange juice." },
+    { "id": "fresh-mango", "category": "juices", "ar": "مانجو", "en": "Fresh Mango", "price": 12, "kcal": 180, "descAr": "عصير مانجو طبيعي كثيف ومنعش.", "descEn": "Rich, velvety fresh mango juice." },
+    { "id": "fresh-strawberry", "category": "juices", "ar": "فراولة", "en": "Fresh Strawberry", "price": 12, "kcal": 90, "descAr": "عصير فراولة طازج بنكهة طبيعية حلوة.", "descEn": "Vibrant and refreshing freshly blended strawberry juice." },
+    { "id": "lemon-mint", "category": "juices", "ar": "ليمون بالنعناع", "en": "Lemon Mint", "price": 9, "kcal": 50, "descAr": "ليمون طازج مخفوق مع أوراق النعناع والثلج.", "descEn": "Zesty fresh lemon blended with cool mint leaves." },
+    { "id": "tabaldi", "category": "juices", "ar": "تبلدي", "en": "Tabaldi (Baobab)", "price": 9, "kcal": 100, "descAr": "عصير التبلدي السوداني الطبيعي المنعش.", "descEn": "Traditional refreshing Sudanese baobab fruit drink." },
+    { "id": "aradeib", "category": "juices", "ar": "عرديب", "en": "Aradeib (Tamarind)", "price": 9, "kcal": 100, "descAr": "عصير العرديب (التمر هندي) الطبيعي البارد.", "descEn": "Chilled natural tamarind drink with a sweet-tangy balance." },
+    { "id": "cold-karkadeh", "category": "juices", "ar": "كركدي", "en": "Cold Karkadeh", "price": 9, "kcal": 100, "descAr": "عصير كركديه بارد ومنعش بطعم متوازن.", "descEn": "Chilled ruby hibiscus drink served over ice." },
+
+    { "id": "mazaj-fal-mojito", "category": "mojito", "ar": "موهيتو مزاج فال", "en": "Mazaj Fal Mojito", "price": 11, "kcal": 180, "featured": true, "descAr": "موهيتو مزاج فال المميز بنكهة فوارة منعشة.", "descEn": "Our signature sparkling Mazaj Fal house mojito." },
+    { "id": "blue-mojito", "category": "mojito", "ar": "موهيتو بلو", "en": "Blue Mojito", "price": 11, "kcal": 160, "descAr": "موهيتو أزرق فوار مع النعناع وشرائح الليمون.", "descEn": "Vibrant blue citrus mojito with fresh mint and lime." },
+    { "id": "strawberry-mojito", "category": "mojito", "ar": "موهيتو فراولة", "en": "Strawberry Mojito", "price": 11, "kcal": 175, "descAr": "موهيتو فوار بنكهة الفراولة الطازجة والنعناع.", "descEn": "Sparkling strawberry mojito muddled with fresh mint." },
+    { "id": "peach-mojito", "category": "mojito", "ar": "موهيتو خوخ", "en": "Peach Mojito", "price": 11, "kcal": 170, "descAr": "موهيتو منعش بنكهة الخوخ والليمون.", "descEn": "Crisp sparkling mojito infused with sweet peach." },
+    { "id": "passion-fruit-mojito", "category": "mojito", "ar": "موهيتو باشن فروت", "en": "Passion Fruit Mojito", "price": 11, "kcal": 180, "descAr": "موهيتو استوائي بنكهة الباشن فروت المنعشة.", "descEn": "Tropical passion fruit sparkling mojito with lime and mint." },
+    { "id": "mango-mojito", "category": "mojito", "ar": "موهيتو مانجو", "en": "Mango Mojito", "price": 12, "kcal": 190, "descAr": "موهيتو فوار غني بنكهة المانجو الاستوائية.", "descEn": "Refreshing sparkling mojito blended with juicy mango." }
+  ]
+}
