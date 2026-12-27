@@ -579,7 +579,7 @@ const cardsHtml = catItems.map((item, idx) => {
       const name = state.lang === 'ar' ? item.ar : item.en;
       const desc = state.lang === 'ar' ? item.descAr : item.descEn;
       const isFeatured = Boolean(item.featured);
-      const imgPath = `./assets/items/${item.id}.webp`;
+      const imgPath = `./${item.id}.webp`;
 
       return `
         <article data-item-id="${item.id}"
@@ -700,7 +700,7 @@ function openModal(item) {
 
 const media = document.getElementById('modalMediaContainer');
   media.innerHTML = `
-    <img src="./assets/items/${item.id}.webp"
+    <img src="./${item.id}.webp"
          alt="${name}"
          class="w-full h-full object-cover object-center"
          onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');" />
